@@ -1,0 +1,19 @@
+# Core State Machine & Agent Framework
+langgraph>=0.2.0
+langchain-core>=0.3.0
+langchain-google-genai>=2.0.0
+google-genai>=1.0.0
+
+# Data Models & Validation
+pydantic>=2.7.0
+python-dotenv>=1.0.1
+
+# Memory Layer
+chromadb>=0.5.0
+
+# Dashboard & Visualization
+streamlit>=1.35.0
+
+# Testing & Quality
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
